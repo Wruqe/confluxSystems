@@ -1,0 +1,9 @@
+{
+  "stations": [
+    {"id":"a","kind":"shipping","x":1,"y":2,"yaw":0},
+    {"id":"b","kind":"pickup","x":3,"y":4,"yaw":0},
+    {"id":"c","kind":"charger","x":-2,"y":1,"yaw":0},
+    {"id":"d","kind":"dropoff","x":1,"y":3,"yaw":0}
+  ],
+  "spawn_points": [{"id":"test_bot","x":0,"y":2,"yaw":1.5}]
+}
